@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Secure Real-Time Multiplayer Game</title>
+    <meta
+      name="description"
+      content="An example for the fCC InfoSec Secure Real-Time Multiplayer Game project"
+    />
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="../public/style.css" type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <script src="/socket.io/socket.io.js"></script>
+  </head>
+  <body>
+    <div class="game-container">
+      <div class="game-info">
+        <h1>Cookie Collection Rush</h1>
+        <div class="stats-container">
+          <div class="score-display">
+            <h2>Score: <span id="current-score">0</span></h2>
+          </div>
+          <div class="rank-display">
+            <h2 id="current-rank">Rank: 1/1</h2>
+          </div>
+        </div>
+        <div class="instructions">
+          <p>Use <strong>WASD</strong> or <strong>Arrow Keys</strong> to move</p>
+          <p>Collect <strong>Cookies</strong> to increase your score!</p>
+        </div>
+        <div class="game-board">
+          <canvas 
+            ref="game"
+            id="game-window" 
+            width="640" 
+            height="480"
+          >
+          </canvas>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="../public/game.mjs" type="module"></script>
+</html>
